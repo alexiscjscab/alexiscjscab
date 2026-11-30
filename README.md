@@ -21,7 +21,6 @@
 
 **ES:** Desarrollador de Software interesado en crear aplicaciones web sólidas y experiencias interactivas. Actualmente profundizando mis conocimientos en .NET, C# y Unity.
 
-- 🔭 Currently working on: [Arklone](https://github.com/alexiscjscab/Arklone)
 - 🌱 Learning: C#, .NET, Unity and Game Development.
 - 💡 Interests: Web Development, Software Architecture and Video Games.
 
